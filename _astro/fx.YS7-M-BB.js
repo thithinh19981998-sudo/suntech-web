@@ -1,0 +1,1 @@
+var e=`suntech_fx`,t=matchMedia(`(prefers-reduced-motion:reduce)`),n=()=>{try{return localStorage.getItem(e)===`1`}catch{return!1}},r=t=>{try{t?localStorage.setItem(e,`1`):localStorage.removeItem(e)}catch{}},i=()=>!t.matches||n();export{i as n,r,t};

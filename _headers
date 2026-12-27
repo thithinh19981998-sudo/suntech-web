@@ -9,3 +9,9 @@
   Cache-Control: public, max-age=2592000
 /video/*
   Cache-Control: public, max-age=2592000
+/img-the/*
+  Cache-Control: public, max-age=2592000
+/img-canh/*
+  Cache-Control: public, max-age=2592000
+/img-dai/*
+  Cache-Control: public, max-age=2592000

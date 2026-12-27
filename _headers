@@ -15,3 +15,5 @@
   Cache-Control: public, max-age=2592000
 /img-dai/*
   Cache-Control: public, max-age=2592000
+/img-chia-se/*
+  Cache-Control: public, max-age=2592000

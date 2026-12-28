@@ -125,3 +125,7 @@ article[data-product]>nav a{min-height:48px}
 }
 @media(min-width:1024px){.v-mobile-note{display:none}}
 @media(prefers-reduced-motion:reduce){.v-hero *{transition:none!important}}
+
+.v-option{display:block;font-size:14px;font-weight:600;margin:14px 0}
+.v-option select{display:block;max-width:100%;width:100%;height:46px;margin-top:6px;background:white;color:#15171b;border:1px solid #c7c9cd;border-radius:10px;padding:0 8px;font:inherit}
+@media(max-width:380px){.v-option select{font-size:13px}}

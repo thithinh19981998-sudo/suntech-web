@@ -1,0 +1,1 @@
+function e(e){let t=new URL(location.href);for(let[n,r]of t.searchParams)/^(utm_[a-z0-9_]+|gclid|gbraid|wbraid|fbclid|msclkid|ttclid|gad_source|gad_campaignid)$/i.test(n)&&e.append(n,r);t.search=e.toString(),history.replaceState(history.state,``,t.pathname+t.search+t.hash)}export{e as t};

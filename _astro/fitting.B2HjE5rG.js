@@ -1,0 +1,1 @@
+function e(e){return[`SVT-139`,`SVT-140`].includes(e)?`padlock`:[`SVT-142`,`SVT-143`].includes(e)?`reader`:`fixed`}function t(t,n){switch(e(t)){case`padlock`:return`Ổ bấm · Dùng ngay nếu vừa khoen`;case`reader`:return`Cần bộ điều khiển motor hoặc khoá điện (chưa kèm)`;default:return n?`Chưa gồm công lắp`:`Đã gồm công lắp`}}export{t as n,e as t};

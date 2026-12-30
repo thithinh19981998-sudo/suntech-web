@@ -1,1 +1,0 @@
-import{n as e}from"./options.BpEGGjYQ.js";var t=new URLSearchParams(location.search),n=t.get(`mau`),r=document.querySelector(`[name=note]`);if(n&&r&&/^[A-Z]{3}-\d+$/.test(n)){let i=e[n]?.find(e=>e.id!==`ask`&&e.id===t.get(`phienban`));r.value=`Lắp mẫu ${n}`+(i?` · `+i.label:``)}

@@ -1,4 +1,5 @@
 /*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-91BqXIlr6IRmpUYwPnMGFNXjFrD+egvz1AXmZ3lPWuU=' 'sha256-Lm0SBJGmCopWY2+U5r4uWWKy9lP0EOuRHnu0npYUEro=' 'sha256-VxA68KWJo3hgdLAf/IwoUw7pS7vAYxKBr5BGlh97/vQ=' 'sha256-bNXPL3bemfJsWT/o/w9dsHI9OlP6vrA5HlkB9jhtzhM=' 'sha256-jibtktyTvO+rs8zfUDJLNm54shiekHHqA06cHCeGF34=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
@@ -9,6 +10,9 @@
   Cache-Control: public, max-age=2592000
 /video/*
   Cache-Control: public, max-age=2592000
+/video/
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
 /img-the/*
   Cache-Control: public, max-age=2592000
 /img-canh/*
